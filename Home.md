@@ -1,3 +1,15 @@
+SteemPi
+======
+
 Welcome to the steempi wiki!
+
+For Developers
+------
+
+- [SteemPi folder structure]()
+
+
+For your own installation
+------
 
 - [Installation for Developers (Raspberry - Raspberian - Lighthttp - php7)](https://github.com/techtek/steempi/wiki/SteemPi-with-PHP7,-Lighthttp-on-a-Raspberry-(1,2,3))
