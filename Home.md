@@ -5,6 +5,13 @@ Welcome to the steempi wiki!
 
 *This wiki is valid from version 2 onwards*
 
+For Users
+------
+
+- What is SteemPi?
+- Why SteemPi?
+- [What is Steem?](https://www.steem.center/)
+
 
 For Developers
 ------
