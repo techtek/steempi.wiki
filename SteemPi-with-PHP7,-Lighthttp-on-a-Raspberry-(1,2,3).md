@@ -66,7 +66,7 @@ SteemPi Installation
 `sudo git clone https://github.com/techtek/steempi.git .`
 `sudo git checkout -b dev origin/dev`
 
-`sudo -wget https://raw.githubusercontent.com/composer/getcomposer.org/1b137f8bf6db3e79a38a5bc45324414a6b1f9df2/web/installer -O - -q | sudo php -- --quiet`
+`sudo wget https://raw.githubusercontent.com/composer/getcomposer.org/1b137f8bf6db3e79a38a5bc45324414a6b1f9df2/web/installer -O - -q | sudo php -- --quiet`
 
 `sudo php composer.phar update`
 
