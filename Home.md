@@ -3,6 +3,9 @@ SteemPi
 
 Welcome to the steempi wiki!
 
+*This wiki is valid from version 2 onwards*
+
+
 For Developers
 ------
 
