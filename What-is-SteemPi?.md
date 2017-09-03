@@ -2,9 +2,9 @@ The idea of SteemPi is to bring the Steemit platform and community in a convenie
 
 Other function of SteemPi are related to:
 
-Crypto currency 
-Entertainment 
-Smarthome   
+-Crypto currency
+-Entertainment 
+-Smarthome   
 
 SteemPi is a modulaire system that works on a variety of single board computers such as the Raspberry Pi. because it is a modulair system other functionalities and (Pi) projects can be easily added into the system by us and other developers. 
 
