@@ -1,5 +1,3 @@
-*
-
 The idea of SteemPi is to bring the Steemit platform and community in a convenient way to your TV and mobile devices, it presents the most interesting posts from the people you follow, you can view categories and much more, it even can give  your Steemit account notifications even when your tv is turned off!
 
 Other function of SteemPi are related to:
