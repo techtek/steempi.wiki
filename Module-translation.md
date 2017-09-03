@@ -15,12 +15,12 @@ To translate a module now, you have to create a `locale` folder in your module f
   /locale
     /de
       /LC_MESSAGES
-        /Module.mo
-        /Module.po 
+        /yourModule.mo
+        /yourModule.po 
     /en
       /LC_MESSAGES
-        /Module.mo
-        /Module.po
+        /yourModule.mo
+        /yourModule.po
 
 ```
 
