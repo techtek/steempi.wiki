@@ -15,7 +15,7 @@ The most easy way to describe this project:
 
 SteemPi is a free software that can turn a (cheap) singleboard computer into a Steemit platform, with related functionalities and entertainment, It can be viewed and used in a friendly way on your tv and mobile devices.
  
-### The most similar products and project to SteemPi are:
+### The most similar products and projects to SteemPi are:
 
 Commercial products like Apple Tv, Android Tv Boxes, and Amazon fire box
 
