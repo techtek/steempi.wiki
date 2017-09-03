@@ -8,7 +8,7 @@ Welcome to the steempi wiki!
 For Users
 ------
 
-- What is SteemPi?
+- [What is SteemPi?](https://github.com/techtek/steempi/wiki/What-is-SteemPi%3F)
 - Why SteemPi?
 - [What is Steem?](https://www.steem.center/)
 
