@@ -1,4 +1,4 @@
-SteemPi Modules
+SteemPi modules
 ======
 
 SteemPi offers a modular system with which it is possible to adapt and extend SteemPi to your own needs.
