@@ -32,6 +32,8 @@ Over time people use there big TVs less for Cable subscription content and much 
 Google, Apple and Amazon also knows that people want to use there living room TV's with internet content, and they came up with those expansive Tv-box hardware and software and more and more paid services.
 
 
+### A TV-Box for Steemit
+
 With SteemPi we have made the first steps for Steemits own TV-box platform and in opposite to the above mentioned commercial TV boxes, SteemPi is FREE, OPEN and new apps and function can be made by everyone in a easy way.
 The SteemPi Tv platform is much more flexible when compared with the Commercial options. Both connect to the internet but SteemPi also connects with the Steem Blockchain! 
 
