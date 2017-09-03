@@ -1,6 +1,6 @@
 # SteemPi is Steemit on your Tv (and much more)
 
-The idea of SteemPi is to bring the Steemit platform and community in a convenient way to your TV and mobile devices, it presents the most interesting posts from the people you follow, you can view categories and much more, it even can give  you your Steemit account notifications when your tv is turned off!
+The idea of SteemPi is to bring the Steemit platform and community in a convenient way to your TV and mobile devices, it presents the most interesting posts from the people you follow and interest you the most, you can view categories and much more, it even can give  you your Steemit account notifications when your tv is turned off!
 
 ### Other function of SteemPi are related to:
 
@@ -8,9 +8,9 @@ The idea of SteemPi is to bring the Steemit platform and community in a convenie
 * Entertainment 
 * Smarthome   
 
-SteemPi is a modulaire system that works on a variety of single board computers such as the Raspberry Pi. because it is a modulair system other functionalities and (Pi) projects can be easily added into the system by us and other Steempi enthusiasts. ( 
+SteemPi is a modulaire system that works on a variety of single board computers such as the Raspberry Pi. because of the modulair system other functionalities and (Pi) projects can be easily added into the system by us and other developers and Steempi enthusiasts. (In the "For Developers" section of this Wiki you can find more about this) 
 
-The most easy way to describe this project: SteemPi is a free software that can turn a (cheap) singleboard computer into a Steemit platform with related functionalities and entertainment displayed on your tv and mobile devices.
+The most easy way to describe this project: SteemPi is a free software that can turn a (cheap) singleboard computer into a Steemit platform with related functionalities and entertainment, displayed on your tv and mobile devices.
  
 ### The most similar products to SteemPi are:
 
