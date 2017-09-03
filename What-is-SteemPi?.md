@@ -1,6 +1,7 @@
 # SteemPi is Steemit on your Tv (and much more!)
 
-The idea of SteemPi is to bring the Steemit platform and community in a convenient way to your TV and mobile devices, it presents the most interesting posts from the people you follow and interest you the most, you can view categories and much more, it even can give  you your Steemit account notifications when your tv is turned off!
+The idea of SteemPi is to bring the Steemit platform and community in a convenient way to your Tv and mobile devices, it presents the most interesting posts from the people you follow and have the most interest in.
+You can view categories and much more, it even can give you live notifications, when new replies upvotes and transfers are made to your Steemit account. (With the Led lights and voice notifications you can even get notification when your Tv is turned off!)
 
 ### Other function of SteemPi are related to:
 
@@ -16,14 +17,14 @@ SteemPi is a free software that can turn a (cheap) singleboard computer into a S
  
 ### The most similar products and project to SteemPi are:
 
-Commercial products like Apple Tv, Android tv Boxes, and Amazon fire box
+Commercial products like Apple Tv, Android Tv Boxes, and Amazon fire box
 
 Similar open projects are Kodi, Emustation,   
 
   
 Over time people use there big TVs less for Cable subscription content and much more for internet content, the ideology of SteemPi is to bring Steemit to your TV in combination with Entertainment and Smarthome like features.
 
-Google, Apple and Amazon also knows that we people want to use there living room TV's with internet content, and they came up with those expansive TV box hardware and software and more and more paid services.
+Google, Apple and Amazon also knows that we people want to use there living room TV's with internet content, and they came up with those expansive Tv-box hardware and software and more and more paid services.
 
 
 With SteemPi we have made the first steps for Steemits own TV-box platform and in opposite to the above mentioned commercial TV boxes, SteemPi is FREE, OPEN, New apps and function can be made by everyone and the SteemPi Tv platform is much more flexible when compared with the Commercial options. Both options connect to the internet but SteemPi also connects with the Steem Blockchain. 
