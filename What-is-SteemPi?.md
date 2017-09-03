@@ -24,15 +24,17 @@ Similar open projects are Kodi, Emustation,
   
 Over time people use there big TVs less for Cable subscription content and much more for internet content, the ideology of SteemPi is to bring Steemit to your TV in combination with Entertainment and Smarthome like features.
 
-Google, Apple and Amazon also knows that we people want to use there living room TV's with internet content, and they came up with those expansive Tv-box hardware and software and more and more paid services.
+Google, Apple and Amazon also knows that people want to use there living room TV's with internet content, and they came up with those expansive Tv-box hardware and software and more and more paid services.
 
 
-With SteemPi we have made the first steps for Steemits own TV-box platform and in opposite to the above mentioned commercial TV boxes, SteemPi is FREE, OPEN, New apps and function can be made by everyone and the SteemPi Tv platform is much more flexible when compared with the Commercial options. Both options connect to the internet but SteemPi also connects with the Steem Blockchain. 
+With SteemPi we have made the first steps for Steemits own TV-box platform and in opposite to the above mentioned commercial TV boxes, SteemPi is FREE, OPEN and new apps and function can be made by everyone in a easy way.
+The SteemPi Tv platform is much more flexible when compared with the Commercial options. Both connect to the internet but SteemPi also connects with the Steem Blockchain! 
 
 We don't have any monthly subscriptions and are not planning on doing subscriptions because it is against the ideology of SteemPi, We offer you our software for free and it will work on a variety of inexpensive hardware which enables many people to own one and use, and customize SteemPi to there needs.
 
-The with SteemPi compatible boards can be found online for around 10,- to 50 dollar.
+The boards can be found online for around 10,- to 50 dollar. 
+(Or find and support a local reseller)
 
-List of compatible boards 
+List of SteemPi compatible boards 
 
   
