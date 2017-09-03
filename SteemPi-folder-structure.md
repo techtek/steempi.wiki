@@ -24,7 +24,8 @@ All config files ends with .php and not with .ini and at every ini file you can 
 ledscript
 ------
 
-The ledscript folder includs the GPIO LED script.
+The ledscript folder includs the GPIO LED script. This folder is deprecated, in the near future, we will offer an API to address the individual GPIO.
+
 
 misc
 ------
