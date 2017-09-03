@@ -10,12 +10,11 @@
 
 
 
-<div class=pull-left>
-Write you first Column Text right here followed by closing Markdown Code
-</div>
-<div class=pull-right>
-Now write the Text of your 2nd Column, keep in mind that some Markdown Styling won't Work
-</div>
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
 
 
 
