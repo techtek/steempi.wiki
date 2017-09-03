@@ -16,7 +16,7 @@ For Users
 For Developers
 ------
 
-- [SteemPi folder structure]()
+- [SteemPi folder structure](https://github.com/techtek/steempi/wiki/SteemPi-folder-structure)
 
 
 For your own installation
