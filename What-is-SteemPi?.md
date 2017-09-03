@@ -1,3 +1,7 @@
+https://steemitimages.com/0x0/https://steemitimages.com/DQmbmVECwAJLr8uAENQNcvvQyRCR7pz6pArUxenUhiSDhRk/Logo-03small%20.png
+
+
+
 # SteemPi is Steemit on your Tv (and much more!)
 
 The idea of SteemPi is to bring the Steemit platform and community in a convenient way to your Tv and mobile devices, it presents the most interesting posts from the people you follow and have the most interest in.
