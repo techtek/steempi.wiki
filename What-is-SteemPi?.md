@@ -8,7 +8,7 @@ The idea of SteemPi is to bring the Steemit platform and community in a convenie
 * Entertainment 
 * Smarthome   
 
-SteemPi is a modulaire system that works on a variety of single board computers such as the Raspberry Pi. because it is a modulair system other functionalities and (Pi) projects can be easily added into the system by us and other developers. 
+SteemPi is a modulaire system that works on a variety of single board computers such as the Raspberry Pi. because it is a modulair system other functionalities and (Pi) projects can be easily added into the system by us and other Steempi enthusiasts. ( 
 
 The most easy way to describe this project: SteemPi is a free software that can turn a (cheap) singleboard computer into a Steemit platform with related functionalities and entertainment displayed on your tv and mobile devices.
  
