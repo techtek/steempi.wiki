@@ -1,6 +1,6 @@
 
 
-![SteemPi Logo](https://steemitimages.com/0x0/https://steemitimages.com/DQmbmVECwAJLr8uAENQNcvvQyRCR7pz6pArUxenUhiSDhRk/Logo-03small%20.png)
+![SteemPi Logo](https://steemitimages.com/DQmbmVECwAJLr8uAENQNcvvQyRCR7pz6pArUxenUhiSDhRk/Logo-03small%20.png)
 
 
 # SteemPi is Steemit on your Tv (and much more!)
