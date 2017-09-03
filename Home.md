@@ -9,7 +9,7 @@ For Users
 ------
 
 - [What is SteemPi?](https://github.com/techtek/steempi/wiki/What-is-SteemPi%3F)
-- Why SteemPi?
+- [Why SteemPi?](https://github.com/techtek/steempi/wiki/Why-SteemPi%3F)   
 - [What is Steem?](https://www.steem.center/)
 
 
