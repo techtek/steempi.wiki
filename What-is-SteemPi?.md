@@ -35,6 +35,6 @@ We don't have any monthly subscriptions and are not planning on doing subscripti
 The boards can be found online for around 10,- to 50 dollar. 
 (Or find and support a local reseller)
 
-List of SteemPi compatible boards 
+- [SteemPi-board-compatibility-list](https://github.com/techtek/steempi/wiki/SteemPi-board-compatibility-list)    
 
   
