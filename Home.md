@@ -2,7 +2,7 @@
 
 Welcome to the Steempi wiki!
 
-It is very nice that you have found this page, On this Wiki you can find documentation and information about the SteemPi system,
+It is very nice that you have found this page, on this Wiki you can find documentation and information about the SteemPi system,
 how to get started? But also how to improve SteemPi and how to add functionalities in a easy way.
 
 If anythings is unclear or if you are experiencing problems you can make a issue for it here on Github or contact us on Steemit.com or Steemit.chat
