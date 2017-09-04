@@ -10,6 +10,9 @@ If anythings is unclear or if you are experiencing problems you can make a issue
 
 *This wiki is valid from version 2 and above*
 
+
+# Get started!:
+
 For Users
 ------
 
