@@ -14,7 +14,7 @@ You can view categories and much more, it even can give you live notifications w
 * Entertainment 
 * Smarthome   
 
-SteemPi is a modulaire system that works on a variety of single board computers such as the Raspberry Pi. because of the modulair system other functionalities and (Pi) projects can be easily added into the system by us and other developers and Steempi enthusiasts. (In the "For Developers" section of this Wiki you can find more about this) 
+SteemPi is a modulaire system that works on a variety of single board computers such as the Raspberry Pi. because of the modulair system other functionalities and (Pi) projects can be easily added into SteemPi by us and other developers and Steempi enthusiasts. (In the "For Developers" section of this Wiki you can find more about this) 
 
 The most easy way to describe this project: 
 
