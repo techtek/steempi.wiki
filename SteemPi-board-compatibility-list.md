@@ -25,8 +25,8 @@
  
 <p>
 (Beside the above boards SteemPi probably also works on other (single board) computers that are compatible with:
-- PHP 7 (For the graphical interface)
-- The Wiringpi GPIO library. (For LED notifications)
+* PHP 7 (For the graphical interface)
+* The Wiringpi GPIO library. (For LED notifications)
 
 
 The boards can be bought on-line, or find and support a local reseller.
