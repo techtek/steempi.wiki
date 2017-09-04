@@ -28,7 +28,9 @@ Install lighttpd (Webserver)
 Install php7
 ------
 
-`sudo echo "deb http://httpredir.debian.org/debian stretch main contrib non-free" | tee /etc/apt/sources.list.d/debian-stretch.list`
+```bash
+sudo echo "deb http://httpredir.debian.org/debian stretch main contrib non-free" | tee /etc/apt/sources.list.d/debian-stretch.list
+```
 
 `sudo apt-get update -y`
 
@@ -41,13 +43,13 @@ Install php7
 
 Enable fastcgi and tell Lighttpd where to find PHP.
 ------
-`
+```bash
 sudo tee /etc/lighttpd/conf-enabled/php.conf > /dev/null <<EOF
 fastcgi.server += (".php" => ((
         "socket" => "/var/run/php/php7.0-fpm.sock"
 )))
 EOF
-`
+```
 
 `sudo lighttpd-enable-mod fastcgi`
 
@@ -66,7 +68,9 @@ SteemPi Installation
 `sudo git clone https://github.com/techtek/steempi.git .`
 `sudo git checkout -b dev origin/dev`
 
-`sudo wget https://raw.githubusercontent.com/composer/getcomposer.org/1b137f8bf6db3e79a38a5bc45324414a6b1f9df2/web/installer -O - -q | sudo php -- --quiet`
+```bash
+sudo wget https://raw.githubusercontent.com/composer/getcomposer.org/1b137f8bf6db3e79a38a5bc45324414a6b1f9df2/web/installer -O - -q | sudo php -- --quiet
+```
 
 `sudo php composer.phar update`
 
