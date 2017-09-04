@@ -1,5 +1,4 @@
-SteemPi
-======
+![SteemPi Logo](https://steemitimages.com/DQma6ApESY33HDv42eZt2VckaraCDUtcrQP8JVV4eaq5Wr2/Logo-03verysmall%20.png)
 
 Welcome to the Steempi wiki!
 
