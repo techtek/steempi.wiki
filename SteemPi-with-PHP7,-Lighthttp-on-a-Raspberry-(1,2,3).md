@@ -66,6 +66,7 @@ SteemPi Installation
 `sudo apt-get install git -y`
 
 `sudo git clone https://github.com/techtek/steempi.git .`
+
 `sudo git checkout -b dev origin/dev`
 
 ```bash
