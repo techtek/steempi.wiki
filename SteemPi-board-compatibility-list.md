@@ -1,4 +1,5 @@
-SteemPi is compatible with the following boards:
+## SteemPi is compatible with the following boards:
+<br></br>
 
 | Board                |     Status    |    info     |
 | -------------------- |:-------------:| -----------:|
