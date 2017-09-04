@@ -6,7 +6,7 @@
 # SteemPi is Steemit on your Tv (and much more!)
 
 The idea of SteemPi is to bring the Steemit platform and community in a convenient way to your Tv and mobile devices, it presents the most interesting posts from the people you follow and have the most interest in.
-You can view categories and much more, it even can give you live notifications, when new replies upvotes and transfers are made to your Steemit account. (With the Led lights and voice notifications you can even get notification when your Tv is turned off!)
+You can view categories and much more, it even can give you live notifications when new replies, upvotes and transfers are made to your Steemit account. (With the Led lights and voice notifications you can even get notification when your Tv is turned off!)
 
 ### Other function of SteemPi are related to:
 
