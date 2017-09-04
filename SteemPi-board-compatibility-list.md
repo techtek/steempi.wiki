@@ -1,4 +1,4 @@
-
+SteemPi is compatible with the following boards:
 
 | Board                |     Status    |    info     |
 | -------------------- |:-------------:| -----------:|
