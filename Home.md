@@ -6,7 +6,7 @@ Welcome to the Steempi wiki!
 On this part of our SteemPi Github page you can find documentation and information about the system.
 How to get started? But also how to improve SteemPi.
 
-If anythings is unclear or if you are experiencing problems you can make a issue or contact us on Steemit.com or Steemit.chat
+If anythings is unclear or if you are experiencing problems you can make a issue for it here on Github or contact us on Steemit.com or Steemit.chat
 
 *This wiki is valid from version 2 and above*
 
