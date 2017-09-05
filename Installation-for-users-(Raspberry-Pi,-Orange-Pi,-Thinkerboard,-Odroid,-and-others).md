@@ -7,7 +7,8 @@
 Install the latest version of Armbian on your SD card with `Win32diskimager`
 
 <code>https://www.armbian.com/download/</code>
-``https://sourceforge.net/projects/win32diskimager/
+
+<code>https://sourceforge.net/projects/win32diskimager/<code>
 
 - Boot up the system and connect to your home network and the internet (Wifi or cable)
 - Enable SSH <code>Start > Preferences > Raspberry Pi Configuration > Interfaces > Enable ssh</code>
