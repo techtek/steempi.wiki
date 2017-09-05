@@ -19,7 +19,7 @@ Install the latest version of Armbian on your SD card with `Win32diskimager`
 
 <h3>Step 2: SteemPi Installation</h3>
 
-- Install Apache and PHP5, open a terminal and copy and paste the following commands: <code>sudo apt-get update</code> and install with the command <code>sudo apt-get install apache2 php7.0 libapache2-mod-php7.0</code> 
+- Install Apache and PHP7, open a terminal and copy and paste the following commands: <code>sudo apt-get update</code> and install with the command <code>sudo apt-get install apache2 php7.0 libapache2-mod-php7.0</code> 
 - Test the Apache websserver by opening a browser and type in the IP of your board, it should show a "it works" page. 
 - If the test went ok you can delete the index file from /var/www/html/ open the directory by using the command <code>cd /var/www/html/</code> and to remove, <code>sudo rm index.html</code> 
 
