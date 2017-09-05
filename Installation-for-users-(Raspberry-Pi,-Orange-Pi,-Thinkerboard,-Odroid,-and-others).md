@@ -44,15 +44,15 @@ The Webinterface is done!, Open the IP address of your board in a browser and yo
 
 (and you should solder the correct resistor to the LED. it works without one, no problems so far but you may damage the board if you dont use one.)
 - Make ledscript-orangepi-h3soc.sh executable, <code>cd /var/www/html/ledscript/</code> and use the command <code>sudo chmod u+x ledscript-orangepi-h3soc.sh</code> 
-- To run the script manualy: <code>cd /var/www/html/ledscript/</code> and to run it, <code>sudo ./ledscript.sh</code> The LED should blink one time because it detected change.
+- To run the script manualy: <code>cd /var/www/html/ledscript/</code> and to run it, <code>sudo ./ledscript-orangepi-h3soc.sh</code> The LED should blink one time because it detected change.
 
 You can test if it is working by making a reply on my Steemit account <code>http://steemit.com/@techtek</code> 
 This way you can test if your LED lights up, and it's a way to let me know you installed SteemPi.   
 
 If the LED lights up, change <code>@techtek</code> in the script, to watch your account for updates to do this, use the commands:
-<code>cd /var/www/html/ledscript/</code> and to edit use the command <code>sudo nano ledscript.sh</code> edit the username in the URL and exit and save with, ctrl+x
+<code>cd /var/www/html/ledscript/</code> and to edit use the command <code>sudo nano ledscript-orangepi-h3soc.sh</code> edit the username <code>@techtek</code> to your username in the URL and exit and save with, ctrl+x
 
-To make ledscript.sh boot on startup, <code>sudo nano /etc/rc.local</code> add in this file before exit 0 this line <code>/var/www/html/ledscript/./ledscript.sh</code>
+To make ledscript-orangepi-h3soc.sh boot on startup, <code>sudo nano /etc/rc.local</code> add in this file before exit 0 this line <code>/var/www/html/ledscript/./ledscript-orangepi-h3soc.sh</code>
 and exit and save with, ctrl+x
 <br>
 <br>
