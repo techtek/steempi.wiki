@@ -1,4 +1,5 @@
-<h2>SteemPi v2.0 Tutorial</h2>
+<h2>SteemPi Installation instructions for Orangi Pi 
+(H3 boards, Orange pi pc plus, orange pi pc, orange pi one, orange pi zero plus 2, and possibly other H3 Soc boards)</h2>
 <br>
 
 
