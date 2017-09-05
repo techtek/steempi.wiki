@@ -19,7 +19,6 @@ For Users
 - [What is Steem?](https://www.steem.center/)
 
 
-https://github.com/techtek/steempi/wiki/Installation-for-users-(Raspberry-Pi,-Orange-Pi,-Thinkerboard,-Odroid,-and-others)
 For your own installation
 ------
 
