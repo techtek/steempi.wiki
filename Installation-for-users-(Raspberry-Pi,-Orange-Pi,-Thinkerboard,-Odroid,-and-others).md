@@ -25,12 +25,19 @@ Install the latest version of Armbian on your SD card with `Win32diskimager`
 
 - Clone the SteemPi project files to your Pi <code>cd /var/www/</code> and to clone it into the root html folder use the command, <code>sudo git clone https://github.com/techtek/steempi.git html</code>
 
-The Webinterface is done!, Open the IP of your Pi in a browser and you should see the SteemPi webinterface.
+The Webinterface is done!, Open the IP address of your board in a browser and you should see the SteemPi webinterface.
 <br>
 <br>
 
 
 <h3>Step 3: Steemit LED light notifications</h3>
+
+- Install wiringpi library to be able to control the GPIO pins <code>git clone https://github.com/zhaolei/WiringOP.git -b h3</code> 
+
+`cd WiringOP`
+`chmod +x ./build`
+`sudo ./build`
+
 
 - Connect a LED (+) to physical Pin 12 on the header of your Orange Pi board and the other end to ground pin (pin39) 
 <code>gpio readall</code> to double check the pin out diagram.
