@@ -25,7 +25,7 @@ For your own installation
 - [Installation for user (Orange Pi - Armbian - apache - php7)](https://github.com/techtek/steempi/wiki/Installation-for-users-(Orange-Pi-boards-that-uses-the-H3-Soc))
 
 
-
+<br></br>
 
 For Developers
 ------
