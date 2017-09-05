@@ -19,6 +19,15 @@ For Users
 - [What is Steem?](https://www.steem.center/)
 
 
+https://github.com/techtek/steempi/wiki/Installation-for-users-(Raspberry-Pi,-Orange-Pi,-Thinkerboard,-Odroid,-and-others)
+For your own installation
+------
+
+- [Installation for user (Orange Pi - Armbian - apache - php7)](https://github.com/techtek/steempi/wiki/Installation-for-users-(Orange-Pi-boards-that-uses-the-H3-Soc))
+
+
+
+
 For Developers
 ------
 
