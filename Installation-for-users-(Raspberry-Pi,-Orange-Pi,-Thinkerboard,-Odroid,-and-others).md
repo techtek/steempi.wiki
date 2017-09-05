@@ -43,11 +43,7 @@ The Webinterface is done!, Open the IP address of your board in a browser and yo
 <code>gpio readall</code> to double check the pin out diagram.
 
 (and you should solder the correct resistor to the LED. it works without one, no problems so far but you may damage the board if you dont use one.)
-- <code>cd /var/www/html/ledscript</code> and <code>sudo nano ledscript.sh</code> and change in the script: 
-"gpio mode 0 out" to "gpio mode 1 out" 
-"gpio write 0 1" to "gpio write 1 1"
-"gpio write 0 0" to "gpio write 1 0"
-- Make ledscript.sh executable, <code>cd /var/www/html/ledscript/</code> and use the command <code>sudo chmod u+x ledscript.sh</code> 
+- Make ledscript-orangepi-h3soc.sh executable, <code>cd /var/www/html/ledscript/</code> and use the command <code>sudo chmod u+x ledscript-orangepi-h3soc.sh</code> 
 - To run the script manualy: <code>cd /var/www/html/ledscript/</code> and to run it, <code>sudo ./ledscript.sh</code> The LED should blink one time because it detected change.
 
 You can test if it is working by making a reply on my Steemit account <code>http://steemit.com/@techtek</code> 
