@@ -33,7 +33,7 @@ The Webinterface is done!, Open the IP address of your board in a browser and yo
 
 <h3>Step 3: Steemit LED light notifications</h3>
 
-- Install wiringpi library to be able to control the GPIO pins with the following commands <code>cd</code><code>git clone https://github.com/zhaolei/WiringOP.git -b h3</code> 
+- Install wiringpi library to be able to control the GPIO pins with the following commands <code>cd</code> and the command <code>git clone https://github.com/zhaolei/WiringOP.git -b h3</code> to install
 
 `cd WiringOP`
 `chmod +x ./build`
