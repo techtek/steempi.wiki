@@ -11,7 +11,7 @@ If anythings is unclear or if you are experiencing problems you can make a issue
 
 # Get started:
 
-For Users
+About
 ------
 
 - [What is SteemPi?](https://github.com/techtek/steempi/wiki/What-is-SteemPi%3F)
