@@ -29,5 +29,5 @@ For Developers
 For your own installation
 ------
 
-- [Installation Raspberry - Raspberian - Lighthttp - php7](https://github.com/techtek/steempi/wiki/SteemPi-with-PHP7,-Lighthttp-on-a-Raspberry-(1,2,3))
+- [Installation Raspberry - Raspbian - Lighthttp - php7](https://github.com/techtek/steempi/wiki/SteemPi-with-PHP7,-Lighthttp-on-a-Raspberry-(1,2,3))
 - [Installation Orange Pi - Armbian - apache - php7](https://github.com/techtek/steempi/wiki/Installation-for-users-(Orange-Pi-boards-that-uses-the-H3-Soc))
