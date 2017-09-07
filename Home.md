@@ -19,6 +19,28 @@ For Users
 - [What is Steem?](https://www.steem.center/)
 
 
+Installation and Update
+------
+
+### Installation
+
+The easiest installation is with the dev version now.
+
+```
+sudo git clone https://github.com/techtek/steempi.git .
+sudo git checkout -b dev origin/dev
+sudo ./install
+```
+
+For those who wants to make a detailed installation itself, already has a pi or simply want to install everything itself, we recomend our tutorials **For your own installation (Developers) - at the bottom**
+
+### Update Version 2
+
+```
+sudo ./steempi update
+```
+
+
 For Developers
 ------
 
@@ -26,7 +48,8 @@ For Developers
 - [SteemPi modules](https://github.com/techtek/steempi/wiki/SteemPi-Modules) 
 - [Module translation](https://github.com/techtek/steempi/wiki/Module-translation)
 
-For your own installation
+
+For your own installation (Developers)
 ------
 
 - [Installation Raspberry - Raspbian - Lighthttp - php7](https://github.com/techtek/steempi/wiki/SteemPi-with-PHP7,-Lighthttp-on-a-Raspberry-(1,2,3))
