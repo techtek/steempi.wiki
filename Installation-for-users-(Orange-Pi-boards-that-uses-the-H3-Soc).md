@@ -55,7 +55,9 @@ If the LED lights up, change <code>@techtek</code> in the script, to watch your 
 
 To make ledscript-orangepi-h3soc.sh boot on startup, <code>sudo nano /etc/rc.local</code> add in this file before exit 0 this line <code>/var/www/html/ledscript/./ledscript-orangepi-h3soc.sh</code>
 and exit and save with, ctrl+x
+
 <br>
+
 Additionally you could add this to rc.local to start SteemPi on each boot DISPLAY=:0 chromium-browser --incognito --kiosk http://localhost/
 
 <code>sudo nano /etc/rc.local</code>
