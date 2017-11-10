@@ -67,8 +67,11 @@ Also add to rc.local
 
 <code>
 gpio mode 0 out
-gpio mode 1 out<
-gpio mode 2 out</code>
+
+gpio mode 1 out
+
+gpio mode 2 out
+</code>
 
 To make the GPIO(led) ports output ports
 
