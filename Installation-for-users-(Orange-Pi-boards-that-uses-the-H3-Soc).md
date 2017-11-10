@@ -58,16 +58,16 @@ and exit and save with, ctrl+x
 
 <br>
 
-Additionally you could add this to rc.local to start SteemPi on each boot DISPLAY=:0 chromium-browser --incognito --kiosk http://localhost/
+Additionally you could add this to rc.local to start SteemPi on each boot <code>DISPLAY=:0 chromium-browser --incognito --kiosk http://localhost/ </code>
 
 <code>sudo nano /etc/rc.local</code>
 
 
 Also add to rc.local 
 
-gpio mode 0 out
-gpio mode 1 out
-gpio mode 2 out
+<code>gpio mode 0 out</code>
+<code>gpio mode 1 out</code>
+<code>gpio mode 2 out</code>
 
 To make the GPIO(led) ports output ports
 
