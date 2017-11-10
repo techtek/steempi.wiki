@@ -65,9 +65,10 @@ Additionally you could add this to rc.local to start SteemPi on each boot <code>
 
 Also add to rc.local 
 
-<code>gpio mode 0 out</code>
-<code>gpio mode 1 out</code>
-<code>gpio mode 2 out</code>
+<code>
+gpio mode 0 out
+gpio mode 1 out<
+gpio mode 2 out</code>
 
 To make the GPIO(led) ports output ports
 
