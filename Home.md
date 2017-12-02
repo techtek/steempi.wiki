@@ -23,7 +23,7 @@ About
 Installation and Update
 ------
 
-### Installation
+### Installation (for RPI's)
 
 The easiest installation is with the dev version now.
 
@@ -53,5 +53,6 @@ For Developers
 For your own installation (Developers)
 ------
 
+- [How to install SteemPi on an Ubuntu system or How to install SteemPi as developer](https://github.com/techtek/steempi/wiki/How-to-install-SteemPi-on-an-Ubuntu-system-(or-for-developer))
 - [Installation Raspberry - Raspbian - Lighthttp - php7](https://github.com/techtek/steempi/wiki/SteemPi-with-PHP7,-Lighthttp-on-a-Raspberry-(1,2,3))
 - [Installation Orange Pi - Armbian - apache - php7](https://github.com/techtek/steempi/wiki/Installation-for-users-(Orange-Pi-boards-that-uses-the-H3-Soc))
