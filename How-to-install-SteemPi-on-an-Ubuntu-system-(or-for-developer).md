@@ -1,0 +1,89 @@
+How to install SteemPi on an Ubuntu system
+or
+How to install SteemPi as developer
+======
+
+
+## First of all, you need:
+
+- Running Apache / NGINX (or another Webserver)
+- PHP (PHP 7 is prefered)
+- GIT
+
+For PHP 7 you need
+- php7.0-mbstring (sudo apt-get install php7.0-mbstring)
+
+
+## 1. Checkout the repository
+
+```
+git clone git@github.com:techtek/steempi.git .
+```
+
+
+## 2. Download Composer (PHP Package Manager)
+
+```
+php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
+
+php -r "if (hash_file('SHA384', 'composer-setup.php') === '544e09ee996cdf60ece3804abc52599c22b1f40f4323403c44d44fdfdd586475ca9813a858088ffbc1f233e9b180f061') { echo 'Installer verified'; } else { echo 'Installer corrupt'; unlink('composer-setup.php'); } echo PHP_EOL;"
+
+php composer-setup.php
+
+php -r "unlink('composer-setup.php');"
+```
+
+```
+php composer.phar update
+```
+
+
+## 3. Creating Settings
+
+```
+mkdir etc/
+```
+
+Create Configuration:
+
+```
+nano etc/conf.ini.php
+```
+
+and copy the following content to conf. ini. php:
+
+```
+;<?php exit; ?>
+
+[steempi]
+language = "en_EN"
+modulesOrder = "feed,dtube,spectacles,steemstream,steemsupply,discord,WhaleSonar,Steemitpond,stats,issLive,bitcoinexplorer,duckduckgo,MontereyBayAquarium,openhab,raspberrypiorg,tedcom,settings"
+
+[steemit]
+username = ""
+
+[modules]
+feed = 1
+issLive = 0
+settings = 1
+stats = 1
+Steemitpond = 1
+WhaleSonar = 1
+discord = 1
+bitcoinexplorer = 0
+dtube = 1
+duckduckgo = 0
+MontereyBayAquarium = 0
+openhab = 0
+raspberrypiorg = 0
+spectacles = 1
+steemstream = 1
+steemsupply = 1
+tedcom = 0
+```
+
+## 4. Then run an update
+
+```
+sudo ./steempi update
+```
