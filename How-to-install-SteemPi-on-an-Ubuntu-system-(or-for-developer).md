@@ -11,48 +11,59 @@ How to install SteemPi as developer
 - GIT
 
 For PHP 7 you need
-- php7.0-mbstring (sudo apt-get install php7.0-mbstring)
+- php7.0-mbstring
 
+```bash
+sudo apt-get install php-mbstring php7.0-mbstring php-gettext libapache2-mod-php7.0
+```
+
+```bash
+sudo systemctl restart apache2
+```
 
 ## 1. Checkout the repository
 
-```
+```bash
 git clone git@github.com:techtek/steempi.git .
 ```
 
 
 ## 2. Download Composer (PHP Package Manager)
 
-```
+```bash
 php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
+```
 
+```bash
 php -r "if (hash_file('SHA384', 'composer-setup.php') === '544e09ee996cdf60ece3804abc52599c22b1f40f4323403c44d44fdfdd586475ca9813a858088ffbc1f233e9b180f061') { echo 'Installer verified'; } else { echo 'Installer corrupt'; unlink('composer-setup.php'); } echo PHP_EOL;"
-
+```bash
+```bash
 php composer-setup.php
-
+```
+```bash
 php -r "unlink('composer-setup.php');"
 ```
 
-```
+```bash
 php composer.phar update
 ```
 
 
 ## 3. Creating Settings
 
-```
+```bash
 mkdir etc/
 ```
 
 Create Configuration:
 
-```
+```bash
 nano etc/conf.ini.php
 ```
 
 and copy the following content to conf. ini. php:
 
-```
+```bash
 ;<?php exit; ?>
 
 [steempi]
@@ -84,6 +95,6 @@ tedcom = 0
 
 ## 4. Then run an update
 
-```
+```bash
 sudo ./steempi update
 ```
