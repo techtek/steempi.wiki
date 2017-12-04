@@ -25,6 +25,8 @@ sudo systemctl restart apache2
 
 ```bash
 git clone git@github.com:techtek/steempi.git .
+or
+git clone http://github.com/techtek/steempi .
 ```
 
 
